@@ -26,7 +26,7 @@ class AdityaYadav:
             "Google Summer of Code 2025 Contributor @ Apache Software Foundation"
         ]
         self.past = ["Software Engineer @ AcutusAI"]
-        self.date = "01 January 2027"
+        self.date = "02 January 2027"
         self.focus = [
             "Machine Learning", 
             "Mathematical Modeling", 
